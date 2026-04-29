@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"c:\\\\myprogram\\\\code\\\\tauri\\\\demo\\\\src-tauri\\\\gen\\\\ohos\\\\.hvigor\\\\hvigor-config.json5\"}",
+  "error": "File does not exist. Note: your current working directory is c:\\myprogram\\code\\tauri\\demo.",
+  "timestamp": "2026-04-29T08:19:55.488Z",
+  "retry_count": 1
+}

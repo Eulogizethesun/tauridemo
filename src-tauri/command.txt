@@ -1,0 +1,9 @@
+
+# 最新的
+..\..\temp\tauriNew\target\debug\cargo-tauri.exe android init
+
+# feat/open-harmony的
+..\..\temp\tauriOld\target\debug\cargo-tauri.exe android init
+
+# ohdev的
+..\..\tauri\target\debug\cargo-tauri.exe android init
