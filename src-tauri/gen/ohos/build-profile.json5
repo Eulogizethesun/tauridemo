@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "C:/myprogram/code/tauri/key/key.p12",
+          "storePassword": "0000001B94DE16A3051FB7A75F7F9636BCC76B4F8E50A8DB32DB5504C746B0F6D558ED1D591C6031E29E8C",
+          "keyAlias": "key",
+          "keyPassword": "0000001B6EE17A34B5A2559C470FD382168178CA2D6F48C5ED41FEF4770DE7375229C897463A828E752254",
+          "signAlg": "SHA256withECDSA",
+          "profile": "C:/myprogram/code/tauri/key/debug/debugDebug.p7b",
+          "certpath": "C:/myprogram/code/tauri/key/debug/debug.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "5.0.0(12)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
